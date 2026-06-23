@@ -1,0 +1,9 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Ignore massive raw data and processed parquet files
+data/raw/
+data/processed/
+
+# DO NOT ignore data/exports/ because the UI needs those CSVs!
